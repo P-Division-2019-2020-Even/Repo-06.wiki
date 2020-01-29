@@ -1,11 +1,1 @@
-# #Welcome to the Repo-06 wiki!
-
-
-***
-|sl no.|branch|
-|-|-|
-
-***
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRCgUVcbH3po_GckaHzbj_cRJ4DZ77h1WuJ3wSZXQuXunyxKtBm)
-***
+Design semi-automatic robotic arm which is portable and is able to strike at a particular angle with a particular force and it should work perfectly with regular size carrom board (35*35 inches). The budget should not exceed Rs. 3000.
