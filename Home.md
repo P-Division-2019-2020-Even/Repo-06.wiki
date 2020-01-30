@@ -1,1 +1,0 @@
-Design semi-automatic robotic arm which is portable and is able to strike at a particular angle with a particular force. It is user-friendly machine and should work perfectly with regular size carom board (35*35 inches). The budget should not exceed Rs. 3000.
