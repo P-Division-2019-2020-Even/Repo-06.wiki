@@ -3,6 +3,3 @@
 ***
  
 # 1.1 Questions and answers 
-|Sl no.| Questions   |  Answer  |  Objective/Constraints/Function |
-|-|-|-|-|
-
