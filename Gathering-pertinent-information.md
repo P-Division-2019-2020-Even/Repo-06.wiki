@@ -6,3 +6,14 @@ The source from which the information is collected is through youtube.
 ***
 1. Carom playing robot.
 https://youtu.be/jHkRSSSksBA 
+
+The robot is a human machine interaction.
+
+***
+
+|Slno. |Electrical/Mechanical components | Mechanism involved |
+|-|-|-|
+|1. |Power supply|The working power to the robot is supplied by batteries,solar power or pneumatic power sources.|
+|2. |Actuators|The major function of actuator is to convert energy into movement.|
+|3. |Sensors|Robots are equipped with tactile sensor , it imitates the mechanical properties of touch receptors of human fingerprints.|
+|4. |Controller|Controller is a part of the robot that coordinates all motion of the mechanical system. It also receives an input from immediate environment through various sensors.|
