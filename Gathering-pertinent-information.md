@@ -4,4 +4,4 @@ Here are some information regarding existing solutions of carom robot.
 The source from which the information is collected is through youtube.
 
 ***
-1.
+1. Carom playing robot. 
