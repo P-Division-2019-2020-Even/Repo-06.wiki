@@ -39,4 +39,5 @@ https://youtu.be/18IkxVzs_Zk
 |4. |Arduino mega controller|To write the codes.|
 
 ***
+![Laser guided robot](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Laser.png?raw=true)
  
