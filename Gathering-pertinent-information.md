@@ -28,4 +28,4 @@ The robot is a human machine interaction.
 
 ***
 2. Laser guided carom playing robot.
-[https://youtu.be/18IkxVzs_Zk](Laser guided)
+https://youtu.be/18IkxVzs_Zk
