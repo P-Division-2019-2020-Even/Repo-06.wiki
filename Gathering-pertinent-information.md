@@ -1,3 +1,5 @@
+
+***
    A carom offers an ideally frictionless platform for the motion of the objects(striker/coins).
 
 Here are some information regarding existing solutions of carom robot.
@@ -17,3 +19,5 @@ The robot is a human machine interaction.
 |2. |Actuators|The major function of actuator is to convert energy into movement.|
 |3. |Sensors|Robots are equipped with tactile sensor , it imitates the mechanical properties of touch receptors of human fingerprints.|
 |4. |Controller|Controller is a part of the robot that coordinates all motion of the mechanical system. It also receives an input from immediate environment through various sensors.|
+
+***
