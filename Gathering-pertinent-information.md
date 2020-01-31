@@ -29,3 +29,14 @@ The robot is a human machine interaction.
 ***
 2. Laser guided carom playing robot.
 https://youtu.be/18IkxVzs_Zk
+
+***
+|Sl no. |Electrical/mechanical components |Mechanism involved in it |
+|-|-|-|
+|1. |IR sensor|The recognition technology to hit a coin of any colour.|
+|2. |Laser light|Through the laser light, the robotic arm alignins with the pocket and the coin.|
+|3. |Actuator|The part of the robot which will take the action of hitting at particular coin.|
+|4. |Arduino mega controller|To write the codes.|
+
+***
+ 
