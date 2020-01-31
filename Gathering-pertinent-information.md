@@ -1,5 +1,7 @@
 
 ***
+
+***
    A carom offers an ideally frictionless platform for the motion of the objects(striker/coins).
 
 Here are some information regarding existing solutions of carom robot.
@@ -22,3 +24,8 @@ The robot is a human machine interaction.
 
 ***
 ![Carom robot](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/singapore%20carrom%20robot.png?raw=true)
+
+
+***
+2. Laser guided carom playing robot.
+[https://youtu.be/18IkxVzs_Zk](Laser guided)
