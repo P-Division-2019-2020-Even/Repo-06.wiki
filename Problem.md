@@ -1,1 +1,0 @@
-Design a semi-automatic robotic arm which is portable and is able to strike at particular angle with a particular force and can sense the colour of the coins and should work perfectly with a regular size carrom board (35*35 inches).The budget should not exceed Rs 3500.
