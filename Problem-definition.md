@@ -37,4 +37,4 @@
 
 ***
 # Problem definition
-  Design a semi-automatic robotic arm which is user-friendly,portable and has a low maintenance. It should be rigid and stable. The budget should not exceed Rs.3000/- , which has the carom board dimensions 35*35 inches and has a direct power supply. The device should be controlled by user which should strike at particular angle and at particular force. The device should slide over one side of the board , which is controlled by the user. 
+  Design a semi-automatic robotic arm which is user-friendly,portable and has a low maintenance. It should be rigid and stable and should hit the striker to the hole. The budget should not exceed Rs.3000/- , which has the carom board dimensions 35*35 inches and has a direct power supply. The device should be controlled by user which should strike at particular angle and at particular force. The device should slide over one side of the board , which is controlled by the user. 
