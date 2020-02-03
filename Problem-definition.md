@@ -13,6 +13,8 @@
 | b| Semi-automatic.|
 | c| Low-maintenance.|
 | d| Portable.|
+| e| Hitting the striker to make goal.|
+
 
 ***
 |  | Constraints|
@@ -20,6 +22,7 @@
 | a| Budget.|
 | b| Dimensions of carom board.|
 | c| Power supply.|
+
 
 ***
 |  | Functions|
@@ -30,6 +33,7 @@
 | d| Lateral movement of the device.|
 | e| Displaying alert message.|
 | f| Laser guided direction.|
+| g| Movement of the arm.|
 
 ***
 # Problem definition
