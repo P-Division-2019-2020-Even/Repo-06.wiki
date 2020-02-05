@@ -10,3 +10,6 @@ Establishing function.
 | 5|  Strike with particular angle. |
 | 6|  Sense the striker.|
 | 7|  Indicate after hitting goal.|
+
+***
+
