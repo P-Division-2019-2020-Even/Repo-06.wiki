@@ -25,13 +25,12 @@
 
 _Step 1:_Prepare a list of designs objetives.
 
-|  |Objectives |
+| | Objective|
 |-|-|
-| a| User friendly.|
-| b| Semi-automatic.|
-| c| Low-maintenance.|
-| d| Portable.|
-| e| Hitting the striker to the target.|
+| a|User friendly.|
+| b|Portable.|
+| c|Low maintenance.|
+| d|Hit the target.|
 
 
 ***
