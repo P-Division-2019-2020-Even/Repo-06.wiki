@@ -23,25 +23,32 @@
 # 1.3 Identifying Client's Objectives
 
 
-_Step 1:_
+_Step 1:_Prepare a list of designs objetives
+
 |  |Objectives |
 |-|-|
 | a| User friendly.|
 | b| Semi-automatic.|
 | c| Low-maintenance.|
 | d| Portable.|
-| e| Hitting the striker to make goal.|
+| e| Hitting the striker to the target.|
 
 
 ***
+# 1.4 Identify constraints
+_Step 1: Prepare a list of design constraints
+_
 |  | Constraints|
 |-|-|
 | a| Budget.|
 | b| Dimensions of carom board.|
 | c| Power supply.|
+| d| Fire one carom at a time. |
 
 
 ***
+# 1.5 Establish Functions
+_Step 1: Prepare a list of design functions_
 |  | Functions|
 |-|-|
 | a| Controlling the device through application or bluetooth.|
@@ -49,9 +56,8 @@ _Step 1:_
 | c| Strike at particular force.|
 | d| Lateral movement of the device.|
 | e| Displaying alert message.|
-| f| Laser guided direction.|
 | g| Movement of the arm.|
 
 ***
 # Problem definition
-  Design a semi-automatic robotic arm which is user-friendly,portable and has a low maintenance. It should be rigid and stable and should hit the striker to the hole. The budget should not exceed Rs.3000/- , which has the carom board dimensions 35*35 inches and has a direct power supply. The device should be controlled by user which should strike at particular angle and at particular force. The device should slide over one side of the board , which is controlled by the user. 
+  _Design a semi-automatic robotic arm which is user-friendly,portable and  has a low maintenance . It should be rigid and stable and should hit the striker to the hole. The budget should not exceed Rs.3000/- , which has the carom board dimensions 35*35 inches and has a direct power supply. The device should be controlled by user which should strike at particular angle and at particular force. The device should slide over one side of the board , which is controlled by the user. 
