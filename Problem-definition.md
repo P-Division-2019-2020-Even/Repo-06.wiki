@@ -23,7 +23,7 @@
 # 1.3 Identifying Client's Objectives
 
 
-_Step 1:_Prepare a list of designs objetives
+_Step 1:_Prepare a list of designs objetives.
 
 |  |Objectives |
 |-|-|
@@ -37,7 +37,6 @@ _Step 1:_Prepare a list of designs objetives
 ***
 # 1.4 Identify constraints
 _Step 1: Prepare a list of design constraints
-_
 |  | Constraints|
 |-|-|
 | a| Budget.|
@@ -48,7 +47,7 @@ _
 
 ***
 # 1.5 Establish Functions
-_Step 1: Prepare a list of design functions_
+_Step 1: Prepare a list of design functions.
 |  | Functions|
 |-|-|
 | a| Controlling the device through application or bluetooth.|
