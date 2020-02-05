@@ -1,5 +1,5 @@
 # Functions
-Establishing function.
+ 2.1 Establishing function.
 
 | SL NO|  Functions|
 |-|-|
@@ -12,4 +12,5 @@ Establishing function.
 | 7|  Indicate after hitting goal.|
 
 ***
-
+2.2 Function tree
+![function tree](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/IMG-20200205-WA0001.jpg?raw=true)
