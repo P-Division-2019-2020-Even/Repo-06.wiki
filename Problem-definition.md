@@ -6,8 +6,24 @@
 ![Q &  A](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Question.png?raw=true)
 
 ***
-1.2 # Basic survey and Requirements
 
+
+ # 1.2 Basic survey and Requirements
+| Observations|  Requirements|
+|-|-|
+| 1. Cost | Device to be built with minimum cost.|
+| 2. Device weight| The device should not be heavy and transportable. |
+| 3. Materials to be used| Materials used to build should not be toxic and light weight.|
+| 4. Number of carom coins to be tossed| The device should toss one carom at a time.|
+| 5. No. of operations| The device should work fine for atleast 5 attempts.|
+
+***
+
+
+# 1.3 Identifying Client's Objectives
+
+
+_Step 1:_
 |  |Objectives |
 |-|-|
 | a| User friendly.|
