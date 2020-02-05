@@ -1,5 +1,5 @@
 # Functions
- 2.1 Establishing function.
+ ### 2.1 Establishing functions
 
 | SL NO|  Functions|
 |-|-|
