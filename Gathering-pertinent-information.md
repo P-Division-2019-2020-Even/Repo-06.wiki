@@ -24,7 +24,7 @@ The robot is a human machine interaction.
 
 ***
 
-
+![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/ddd.PNG?raw=true)
 
 ***
 2. Laser guided carom playing robot.
