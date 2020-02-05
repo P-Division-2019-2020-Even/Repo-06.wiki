@@ -31,12 +31,14 @@ _Step 1:_Prepare a list of designs objetives.
 | b|Portable.|
 | c|Low maintenance.|
 | d|Hit the target.|
+| e|Semi automatic.|
 
 
 ***
 # 1.4 Identify constraints
-_Step 1: Prepare a list of design constraints
-|  | Constraints|
+_Step 1: Prepare a list of design constraints.
+
+| | Constraints|
 |-|-|
 | a| Budget.|
 | b| Dimensions of carom board.|
@@ -47,7 +49,8 @@ _Step 1: Prepare a list of design constraints
 ***
 # 1.5 Establish Functions
 _Step 1: Prepare a list of design functions.
-|  | Functions|
+
+| | Functions|
 |-|-|
 | a| Controlling the device through application or bluetooth.|
 | b| Strike at particular angle.|
