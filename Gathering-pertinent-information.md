@@ -23,7 +23,7 @@ The robot is a human machine interaction.
 |4. |Controller|Controller is a part of the robot that coordinates all motion of the mechanical system. It also receives an input from immediate environment through various sensors.|
 
 ***
-![Carom robot](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/singapore%20carrom%20robot.png?raw=true)
+
 
 
 ***
