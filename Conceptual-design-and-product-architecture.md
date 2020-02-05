@@ -19,3 +19,9 @@
 
 ### 2.3 Function clustering
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Annotation.png?raw=true)
+
+***
+### 2.3.1 Sub Systems Identified
+1. Striking Unit
+2. Movement Unit
+3. Indication Unit
