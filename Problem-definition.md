@@ -29,9 +29,8 @@ _Step 1:_Prepare a list of designs objetives.
 |-|-|
 | a|User friendly.|
 | b|Portable.|
-| c|Low maintenance.|
-| d|Hit the target.|
-| e|Semi automatic.|
+| c|Hit the target.|
+| d|Semi automatic.|
 
 
 ***
@@ -42,7 +41,7 @@ _Step 1: Prepare a list of design constraints.
 |-|-|
 | a| Budget.|
 | c| Power supply.|
-| d| The device should work for atleast 2-3 hours.|
+| d| The device should work for 3 hours continuously# ## ### .|
 
 
 ***
