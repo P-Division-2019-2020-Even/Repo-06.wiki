@@ -48,24 +48,24 @@
 | Objectives|weightage|
 |-|-|
 |Portablility| 6|
-|Low maintenance| |
-|Semi-automatic| |
-|User-friendly| |
-|Hit the target| |
+|Low maintenance| 4|
+|Semi-automatic|5 |
+|User-friendly| 5|
+|Hit the target| 9|
 
 ***
 
 ### PUGH Chart
-|Objectives| weightage| Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
-|-|-|-|-|-|-|
-|portablility||||||
-|Low maintenance||||||
-|Semi-automatic||||||
-|User-friendly||||||
-|Hit the target||||||
-|+ Score||||||
-|- score||||||
-|Total|||||||
+|Objectives| weightage| Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|Design Idea 5|
+|-|-|-|-|-|-|-|
+|portablility|6|+|+|Datum|++||
+|Low maintenance|4|+|-|Datum|+|||
+|Semi-automatic|5|-|++|Datum|-|||
+|User-friendly|5|+|+|Datum|+|||
+|Hit the target|9|+|++|Datum|+|||
+|+ Score|||Datum||||
+|- score|||Datum||||
+|Total|||Datum|||||
 
 
 ***
