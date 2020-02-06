@@ -93,29 +93,29 @@
 
 |Design Idea No.|Objective|Score given|Justification|
 |-|-|-|-|
-|3|Portability|||
-||Low-maintenance|||
-||Semi-automatic|||
-||User-friendly|||
-||Hit the target|||
+|3|Portability|Datum||
+||Low-maintenance|Datum||
+||Semi-automatic|Datum||
+||User-friendly|Datum||
+||Hit the target|Datum||
 
 ***
 |Design Idea No.|Objective|Score given|Justification|
 |-|-|-|-|
-|4|Portability|||
-||Low-maintenance|||
-||Semi-automatic|||
-||User-friendly|||
-||Hit the target|||
+|4|Portability|12|It is easily portable.|
+||Low-maintenance|4|Easily available parts are used so maintainance is easy.|
+||Semi-automatic|-5|As more mechanisms are involved it is less semi automatic|
+||User-friendly|5|Easy user interface|
+||Hit the target|9|There will be moderate impact force.|
 
 ***
 |Design Idea No.|Objective|Score given|Justification|
 |-|-|-|-|
-|5|Portability|||
-||Low-maintenance|||
-||Semi-automatic|||
-||User-friendly|||
-||Hit the target|||
+|5|Portability|12|It is easily portable.|
+||Low-maintenance|4|Easily available parts are used so maintainance is easy.|
+||Semi-automatic|10|It is semi automatic.|
+||User-friendly|5|Easy user interface|
+||Hit the target|18|Great Impact.|
 
 
 
