@@ -41,9 +41,8 @@ _Step 1: Prepare a list of design constraints.
 | | Constraints|
 |-|-|
 | a| Budget.|
-| b| Dimensions of carom board.|
 | c| Power supply.|
-| d| Fire one carom at a time. |
+| d| The device should work for atleast 2-3 hours.|
 
 
 ***
@@ -52,7 +51,7 @@ _Step 1: Prepare a list of design functions.
 
 | | Functions|
 |-|-|
-| a| Controlling the device through application or bluetooth.|
+| a| Controlling the device through application or any other devices.|
 | b| Strike at particular angle.|
 | c| Strike at particular force.|
 | d| Lateral movement of the device.|
@@ -61,4 +60,4 @@ _Step 1: Prepare a list of design functions.
 
 ***
 # Problem definition
-  _Design a semi-automatic robotic arm which is user-friendly,portable and  has a low maintenance . It should be rigid and stable and should hit the striker to the hole. The budget should not exceed Rs.3000/- , which has the carom board dimensions 35*35 inches and has a direct power supply. The device should be controlled by user which should strike at particular angle and at particular force. The device should slide over one side of the board , which is controlled by the user. 
+  _Design a semi-automatic robotic arm which is user-friendly,portable and  has a low maintenance . It should be rigid and stable and should hit the striker to the target. The budget should not exceed Rs.3000/- and has a direct power supply. The device should be controlled by user which should strike at particular angle and at particular force. The device should slide over one side of the board , which is controlled by the user. The device should work for atleast 2-3 hours.It should display alert message after hitting the target.
