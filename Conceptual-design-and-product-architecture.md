@@ -25,3 +25,72 @@
 1. Striking Unit
 2. Movement Unit
 3. Indication Unit
+
+***
+
+# Phase 2 : Conceptual Design
+### Assigning weightage for the stated Objectives
+| Objectives|weigntage|
+|-|-|
+|Portablility| |
+|Low maintenance| |
+|Semi-automatic| |
+|User-friendly| |
+|Hit the target| |
+|Cost| |
+
+***
+
+### PUGH Chart
+|Objectives| weightage| Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|-|-|-|-|-|-|
+|portablility||||||
+|Low maintenance||||||
+|Semi-automatic||||||
+|User-friendly||||||
+|Hit the target||||||
+|Cost||||||
+
+***
+
+### Justification
+|Design Idea No.|Objective|Score given|Justification|
+|-|-|-|-|
+||Portability|||
+||Low-maintenance|||
+||Semi-automatic|||
+||User-friendly|||
+||Hit the target|||
+||Cost|||
+
+***
+
+|Design Idea No.|Objective|Score given|Justification|
+|-|-|-|-|
+||Portability|||
+||Low-maintenance|||
+||Semi-automatic|||
+||User-friendly|||
+||Hit the target|||
+||Cost|||
+
+***
+
+|Design Idea No.|Objective|Score given|Justification|
+|-|-|-|-|
+||Portability|||
+||Low-maintenance|||
+||Semi-automatic|||
+||User-friendly|||
+||Hit the target|||
+||Cost|||
+
+***
+|Design Idea No.|Objective|Score given|Justification|
+|-|-|-|-|
+||Portability|||
+||Low-maintenance|||
+||Semi-automatic|||
+||User-friendly|||
+||Hit the target|||
+||Cost|||
