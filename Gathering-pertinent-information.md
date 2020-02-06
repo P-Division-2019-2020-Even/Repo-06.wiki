@@ -42,4 +42,7 @@ The model is of artificial intelligence system.
 
 ***
 ![Laser guided robot](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Laser.png?raw=true)
+
+### Articles related to carrom robot:
+https://www.researchgate.net/publication/235981068_Design_Fabrication_Real_Time_Vision_Based_Control_of_Gaming_Board
  
