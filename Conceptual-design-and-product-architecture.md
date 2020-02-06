@@ -27,8 +27,16 @@
 3. Indication Unit
 
 ***
+## 2.4 Establishing Means-Morphological Chart
 
-# Phase 2 : Conceptual Design
+## 2.5 Concept Generation
+### Concept 1
+### Concept 2
+### Concept 3
+### Concept 4
+
+
+## 2.6 Concept selection.
 ### Assigning weightage for the stated Objectives
 | Objectives|weigntage|
 |-|-|
@@ -94,3 +102,5 @@
 ||User-friendly|||
 ||Hit the target|||
 ||Cost|||
+
+## Selected Design
