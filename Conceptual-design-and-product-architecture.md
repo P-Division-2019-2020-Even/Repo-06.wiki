@@ -28,6 +28,7 @@
 
 ***
 ## 2.4 Establishing Means-Morphological Chart
+![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/table.png?raw=true)
 
 ## 2.5 Concept Generation
 ### Concept 1
