@@ -23,7 +23,7 @@
 # 1.3 Identifying Client's Objectives
 
 
-_Step 1:_Prepare a list of designs objetives.
+_Step 1:_Prepare a list of designs objectives.
 
 | | Objective|
 |-|-|
@@ -50,11 +50,11 @@ _Step 1: Prepare a list of design functions.
 
 | | Functions|
 |-|-|
-| a| Controlling the device through application or any other devices.|
+| a| The device should be controlled remotely.|
 | b| Strike at particular angle.|
 | c| Strike at particular force.|
 | d| Lateral movement of the device.|
-| e| Displaying alert message.|
+| e| Should alert the user.|
 
 ***
 # Problem definition
