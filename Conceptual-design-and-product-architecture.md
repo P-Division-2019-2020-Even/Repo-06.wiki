@@ -32,6 +32,7 @@
 
 ## 2.5 Concept Generation
 ### Concept 1
+
 ### Concept 2
 ### Concept 3
 ### Concept 4
