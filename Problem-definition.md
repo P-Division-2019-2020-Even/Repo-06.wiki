@@ -55,8 +55,7 @@ _Step 1: Prepare a list of design functions.
 | c| Strike at particular force.|
 | d| Lateral movement of the device.|
 | e| Displaying alert message.|
-| g| Movement of the arm.|
 
 ***
 # Problem definition
-  _Design a semi-automatic robotic arm which is user-friendly,portable and  has a low maintenance . It should be rigid and stable and should hit the striker to the target. The budget should not exceed Rs.3000/- and has a direct power supply. The device should be controlled by user which should strike at particular angle and at particular force. The device should slide over one side of the board , which is controlled by the user. The device should work for atleast 2-3 hours.It should display alert message after hitting the target.
+  _Design a semi-automatic robotic arm which is user-friendly and portable. It should be rigid and stable and should hit the strike the target. The budget should not exceed Rs.3000/-. The device should be controlled by user which should strike at particular angle and with particular impact force. The device should slide over one side of the board. The device should work for atleast 3 hours.It should also display alert message after hitting the target.
