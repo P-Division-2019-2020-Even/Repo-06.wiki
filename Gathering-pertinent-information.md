@@ -45,4 +45,7 @@ The model is of artificial intelligence system.
 
 ### Articles related to carrom robot:
 https://www.researchgate.net/publication/235981068_Design_Fabrication_Real_Time_Vision_Based_Control_of_Gaming_Board
- 
+
+                                                                           
+http://bitcollege.in/events/bits2bytes%20site/documents/robocarrom.pdf
+        (This is the rules about Robo carrom.)
