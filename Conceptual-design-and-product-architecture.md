@@ -63,9 +63,9 @@
 |Semi-automatic|5|-|++|Datum|-|++|
 |User-friendly|5|+|+|Datum|+|+|
 |Hit the target|9|+|++|Datum|+|++|
-|+ Score|24|33|Datum|30|40|
-|- score|5|5|Datum|5|0|
-|Total|19|28|Datum|25|40|
+|+ Score||24|33|Datum|30|40|
+|- score||5|5|Datum|5|0|
+|Total|29|19|28|Datum|25|40|
 
 
 ***
