@@ -47,7 +47,6 @@
 |Semi-automatic| |
 |User-friendly| |
 |Hit the target| |
-|Cost| |
 
 ***
 
@@ -59,7 +58,6 @@
 |Semi-automatic||||||
 |User-friendly||||||
 |Hit the target||||||
-|Cost||||||
 
 ***
 
@@ -71,7 +69,6 @@
 ||Semi-automatic|||
 ||User-friendly|||
 ||Hit the target|||
-||Cost|||
 
 ***
 
@@ -82,7 +79,6 @@
 ||Semi-automatic|||
 ||User-friendly|||
 ||Hit the target|||
-||Cost|||
 
 ***
 
@@ -93,7 +89,6 @@
 ||Semi-automatic|||
 ||User-friendly|||
 ||Hit the target|||
-||Cost|||
 
 ***
 |Design Idea No.|Objective|Score given|Justification|
@@ -103,6 +98,6 @@
 ||Semi-automatic|||
 ||User-friendly|||
 ||Hit the target|||
-||Cost|||
+
 
 ## Selected Design
