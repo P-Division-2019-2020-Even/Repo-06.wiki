@@ -62,6 +62,10 @@
 |Semi-automatic||||||
 |User-friendly||||||
 |Hit the target||||||
+|+ Score||||||
+|- score||||||
+|Total|||||||
+
 
 ***
 
