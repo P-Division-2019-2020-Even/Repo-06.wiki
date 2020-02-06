@@ -41,7 +41,7 @@ _Step 1: Prepare a list of design constraints.
 |-|-|
 | a| Budget.|
 | c| Power supply.|
-| d| The device should work for 3 hours continuously# ## ### .|
+| d| The device should work for 3 hours continuously.|
 
 
 ***
