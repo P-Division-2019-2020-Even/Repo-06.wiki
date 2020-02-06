@@ -40,9 +40,9 @@
 
 ## 2.6 Concept selection.
 ### Assigning weightage for the stated Objectives
-| Objectives|weigntage|
+| Objectives|weightage|
 |-|-|
-|Portablility| |
+|Portablility| 6|
 |Low maintenance| |
 |Semi-automatic| |
 |User-friendly| |
