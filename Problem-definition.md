@@ -4,6 +4,9 @@
  
 # 1.1 Questions and answers
 ![Q &  A](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Question.png?raw=true)
+|Sl no.|question |Answer|Objective/constraint/function|
+|-|-|-|-|
+|1.||||
 
 ***
 
