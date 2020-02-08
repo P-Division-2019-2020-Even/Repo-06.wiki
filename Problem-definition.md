@@ -3,10 +3,21 @@
 *******
  
 # 1.1 Questions and answers
-![Q &  A](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Question.png?raw=true)
+
 |Sl no.|question |Answer|Objective/constraint/function|
 |-|-|-|-|
-|1.||||
+|1.|Is the device to be user friendly?|Yes, the device is user-friendly.|Objective.|
+|2.|How the device should work?|The device should work semi-automatic.|Objective.|
+|3.|What is the cost of the device?|The cost of the device should not exceed Rs 4000/-.|Constraint.|
+|4.|How the device should be controlled?|The device to be controlled remotely.|Function.|
+|5.|Is the device portable?|Yes, the device is portable.|Objective|
+|6.|For how much hours it should work?|It should work continuously for 3 hours.|Constraint.|
+|7.|How must the robotic arm function?|It should hit the striker to the target.|Objective.|
+|8.|At what force does the device should strike?|The device should strike with impact force.|function.|
+|9.|How many coins does the device should should strike?|The device should strike one carrom coin at a time.|Constraint.|
+|10.|How the device should function?|The device should control the angle of the arm.|Function.|
+|11.|Should the device be sliding over one side of the carrom board?|Yes the device should slide along one side of the carrom board, controlled by the user. |Function.|
+|12.|Do you want any display message to alert the user?|yes, it should alert the user.|Function.|
 
 ***
 
@@ -42,9 +53,9 @@ _Step 1: Prepare a list of design constraints.
 
 | | Constraints|
 |-|-|
-| a| Budget.|
-| c| Power supply.|
-| d| The device should work for 3 hours continuously.|
+| a| Budget<4000.|
+| b| The device should work for 3 hours.|
+| c| The device should hit one carrom coin at a time.|
 
 
 ***
@@ -54,11 +65,12 @@ _Step 1: Prepare a list of design functions.
 | | Functions|
 |-|-|
 | a| The device should be controlled remotely.|
-| b| Strike at particular angle.|
-| c| Strike at particular force.|
-| d| Lateral movement of the device.|
+| b| Control the angle of the arm..|
+| c| Strike at particular impact force.|
+| d| The device should move along one side.|
 | e| Should alert the user.|
+| f| Hold the striker.| 
 
 ***
 # Problem definition
-  _Design a semi-automatic robotic arm which is user-friendly and portable. It should be rigid and stable and should hit the strike the target. The budget should not exceed Rs.3000/-. The device should be controlled by user which should strike at particular angle and with particular impact force. The device should slide over one side of the board. The device should work for atleast 3 hours.It should also display alert message after hitting the target.
+  _Design a semi-automatic robotic arm which is user-friendly and portable. It should be rigid and stable and should hit the striker at the target. The budget should not exceed Rs.4000/- and should work continuously for 3 hours. The device should hit one carrom coin at a time. It should be controlled remotely by user which should strike at particular impact force .It should control the angle of the arm . The device should slide over one side of the board.It should be able to hold the striker and  alert the user after each goal. 
