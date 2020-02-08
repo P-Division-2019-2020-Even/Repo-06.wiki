@@ -31,7 +31,7 @@
 
 ## 2.5 Concept Generation
 ### Concept 1
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20varshita.png?raw=true)
+
 
 ### Concept 2
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20harsh.png?raw=true)
@@ -40,7 +40,7 @@
 ### Concept 4
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20meghana.png?raw=true)
 ### Concept 5
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/WhatsApp%20Image%202020-02-06%20at%201.08.33%20PM.jpeg?raw=true)
+
 
 ## 2.6 Concept selection.
 ### Assigning weightage for the stated Objectives
