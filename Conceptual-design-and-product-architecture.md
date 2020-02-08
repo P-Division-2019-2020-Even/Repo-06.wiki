@@ -4,10 +4,10 @@
 | SL NO|  Functions|
 |-|-|
 | 1|  Should move along the ends.  |
-| 3|  Hold the striker.|
-| 4|  Strike with particular force.|
-| 5|  Control the angle to strike the coin. |
-| 6|  Indicate after hitting goal.|
+| 2|  Hold the striker.|
+| 3|  Strike with particular impact force.|
+| 4|  Control the angle to strike the coin. |
+| 5|  Alert the user after hitting goal.|
 
 ***
 ### 2.2 Function tree
