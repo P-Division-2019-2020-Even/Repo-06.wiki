@@ -31,10 +31,11 @@
 
 ## 2.5 Concept Generation
 ### Concept 1
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/New%20Doc%202020-02-06%2008.59.21_5.jpg?raw=true)
+![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20harsh.png?raw=true)
 
 ### Concept 2
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20harsh.png?raw=true)
+![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/New%20Doc%202020-02-06%2008.59.21_5.jpg?raw=true)
+
 ### Concept 3
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20sinchana.png?raw=true)
 ### Concept 4
