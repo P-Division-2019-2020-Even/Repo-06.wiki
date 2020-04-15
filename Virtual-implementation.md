@@ -8,7 +8,17 @@
 
 ***
 ## c] 3D design :
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/carrombot1.PNG)
+#  Striking function:
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/carrombot44(2).PNG)
+
+***
+# Movement function:
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/carrombot55(2).PNG)
+
+***
+# Rotation of the arm:
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/carrombot66(3).PNG)
+
+***
+# 3D Model of our system:
+![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/carrombot1.PNG)
