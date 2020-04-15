@@ -7,4 +7,4 @@
 ![Flow chart of the entire system.](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/flow%20chart.jpg)
 
 ***
-## c] 3D design :![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/carrombot1.PNG)
+## c] 3D design :
