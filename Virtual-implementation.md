@@ -33,3 +33,4 @@
 ## e] Motor sizing
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/motor%20sizing.jpg)
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/m2.jpg)
+# Therefore by the calculation 60 rpm dc motor is required for the wheels and 300 rpm dc motor is required for the striker.
