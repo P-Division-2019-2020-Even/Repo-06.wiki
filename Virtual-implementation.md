@@ -43,17 +43,26 @@ Hence M1= 1.19*62.5 = 74.375 g
 v=42.5 cm^3 (17*5*0.5)
 Hence M2 = 100.57 g
 
+
 3} Striking : M3 = d*v
 v=162.5 cm^3 (65*5*0.5)
 Hence M3=263.375 g
+
+***
+
 i] movement of wheel:
 Therefore total torque = t= (M1+M2+M3) * d/2 *1 .5(FS)
 t= 1.643 kg.cm
 -> 60 rpm (According to the value of  torque ).
+
+***
+
 ii] hitting the stiker:
 Total torque = t = 0.2633*0.4*1.5*2.5
                 t = 0.35
 -> 300 rpm
+
+***
 
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/motor%20sizing.jpg)
