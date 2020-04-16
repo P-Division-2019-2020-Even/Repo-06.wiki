@@ -73,4 +73,4 @@ _Step 1: Prepare a list of design functions.
 
 ***
 # Problem definition
-  _Design a semi-automatic robotic arm which is user-friendly and portable. It should be rigid and stable and should hit the striker at the target. The budget should not exceed Rs.4000/- and should work continuously for 3 hours. The device should hit one carrom coin at a time. It should be controlled remotely by user which should strike at particular impact force .It should control the angle of the arm to strike the coin . The device should slide over one side of the board.It should be able to hold the striker and  alert the user after each goal. 
+  _Design a semi-automatic robotic arm which is user-friendly and portable. It should be rigid and stable and should hit the striker at the target. The budget should not exceed Rs.4000/- and should work continuously for 3 hours. The device should hit one carrom coin at a time. It should be controlled remotely by user which should strike at particular impact force .It should control the angle of the arm to strike the coin . The device should slide over one side of the board. 
