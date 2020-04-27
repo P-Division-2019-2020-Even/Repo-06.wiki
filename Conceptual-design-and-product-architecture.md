@@ -3,11 +3,11 @@
 
 | SL NO|  Functions|
 |-|-|
-| 1|  Should move along the ends.  |
-| 2|  Hold the striker.|
+| 1|  Should move along the ends of the board.  |
+| 2|  Hit  the striker to the target.|
 | 3|  Strike with particular impact force.|
 | 4|  Control the angle to strike the coin. |
-| 5|  Alert the user after hitting goal.|
+| 5|  The arm should rotate from 0 to 180 degree & vice versa.|
 
 ***
 ### 2.2 Function tree
@@ -23,7 +23,7 @@
 ### 2.3.1 Sub Systems Identified
 1. Striking Unit
 2. Movement Unit
-3. Indication Unit
+3. Rotation Unit
 
 ***
 ## 2.4 Establishing Means-Morphological Chart
