@@ -11,13 +11,13 @@
 
 ***
 ### 2.2 Function tree
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/tablr.jpeg?raw=true)
 
+![Function tree](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20(155).png)
 
 ***
 
 ### 2.3 Function clustering
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/WhatsApp%20Image%202020-02-08%20at%201.16.07%20PM.jpeg?raw=true)
+
 
 ***
 ### 2.3.1 Sub Systems Identified
