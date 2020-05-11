@@ -1,5 +1,5 @@
 ## a] Circuit diagram :
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20(97).png)
+![circuit diagram](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Funky%20Kup%20(1).png)
 
 ***
 
