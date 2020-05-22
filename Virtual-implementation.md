@@ -36,16 +36,16 @@
 # Motor sizing:
 MASS of 
 1} Movement : M1= d*v (d-density of acrylic sheet = 1.19g/m^3, v- volume of the subsystem)
-v=62.5 cm^3 (25*25*25)
-Hence M1= 1.19*62.5 = 74.375 g
+v=62.5 cm^3 (25.25.25)
+Hence M1= (1.19).(62.5) = 74.375 g
 
 2} Casing : M2= d*v
-v=42.5 cm^3 (17*5*0.5)
+v=42.5 cm^3 (17.5.0.5)
 Hence M2 = 100.57 g
 
 
 3} Striking : M3 = d*v
-v=162.5 cm^3 (65*5*0.5)
+v=162.5 cm^3 (65.5.0.5)
 Hence M3=263.375 g
 
 ***
