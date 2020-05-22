@@ -4,7 +4,7 @@
 ***
 
 ## b] Flow chart : 
-![Flow chart of the entire system.](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/flow%20chart.jpg)
+![flow chart](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20(171).png)
 
 ***
 ## c] 3D design :
