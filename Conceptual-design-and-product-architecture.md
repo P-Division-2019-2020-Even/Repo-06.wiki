@@ -42,7 +42,7 @@
 ### Concept 4
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20meghana.png?raw=true)
 ### Concept 5
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20harsh.png?raw=true)
+![concept 5](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/carrom.jpg)
 
 
 
@@ -124,5 +124,5 @@
 
 ## Selected Design
 DESIGN 5
-![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/harsh.jpg?raw=true)
+![concept 5](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/carrom.jpg)
 
