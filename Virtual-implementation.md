@@ -22,6 +22,7 @@
 
 ***
 # 3D Model of our system:
+![carrom bot](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/board%20explo.PNG)
 ![](https://github.com/P-Division-2019-2020-Even/Repo-06/blob/master/carrombot1.PNG)
 
 
